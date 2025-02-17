@@ -37,7 +37,7 @@ const ContactForm: React.FC = () => {
           Contact <span className="text-blue-500">Us</span>
         </h1>
         <p className="text-2xl font-bold text-center mb-8">
-          Let's bring your dream to the future.
+          Let bring your dream to the future.
         </p>
         <div className="bg-gray-800 p-8 rounded-lg shadow-lg">
           <form ref={form} onSubmit={sendEmail}>
