@@ -13,6 +13,7 @@ const skills = [
   { icon: <SiNextdotjs className="text-gray-500" />, name: "Next.js" },
   { icon: <SiTypescript className="text-blue-600" />, name: "TypeScript" },
   { icon: <SiTailwindcss className="text-teal-400" />, name: "Tailwind CSS" },
+  
   { icon: <SiFirebase className="text-yellow-400" />, name: "Firebase" },
 ];
 

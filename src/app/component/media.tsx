@@ -29,13 +29,13 @@ const SocialLinks: React.FC = () => {
             animationDelay: "0s",
           },
           {
-            href: "https://github.com/DavidHabakkuk",
+            href: "https://github.com/habgit441",
             icon: faGithub,
             color: "hover:text-gray-500",
             animationDelay: "0.2s",
           },
           {
-            href: "https://instagram.com/yourprofile",
+            href: "https://www.instagram.com/hab.dev/",
             icon: faInstagram,
             color: "hover:text-pink-500",
             animationDelay: "0.4s",

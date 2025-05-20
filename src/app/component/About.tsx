@@ -38,7 +38,7 @@ const About = () => {
             About <span className="text-blue-500">Me</span>
           </h1>
           <p className="text-lg md:text-xl leading-relaxed text-gray-300 max-w-3xl mx-auto lg:mx-0">
-            I&apos;m David Habakkuk, a software developer with over 4 years of
+            I&apos;m David Habakkuk, a software developer with over 2  years of
             experience turning complex challenges into powerful digital
             solutions. My passion lies in bringing your ideas to life through
             modern, innovative technologies.
@@ -56,7 +56,7 @@ const About = () => {
               View Projects
             </button>
             <a
-              href="/doc/habakkuk_CV.pdf"
+              href="/doc/Document.pdf"
               download
               className="bg-transparent border border-blue-500 text-blue-500 rounded-full px-10 py-3 shadow-lg hover:bg-blue-500 hover:text-white transition duration-300 text-lg transform hover:translate-y-1"
             >
